@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" stylesheets="@style.css" xmlns="http://javafx.com/javafx/11.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.runtimeTerror.scrumApp.MainScenesController">
+    <HBox fx:id="background" alignment="CENTER_LEFT" prefHeight="40" spacing="10" styleClass="hbox">
+        <Label fx:id="userInfoLabel" styleClass="topLabel" text="User Info" HBox.hgrow="ALWAYS" />
+        <Label fx:id="viewStudentLabel" text="" HBox.hgrow="ALWAYS" styleClass="topLabel"/>
+        <Region HBox.hgrow="ALWAYS" />
+        <Button id="logoutButton" mnemonicParsing="false" onMouseClicked="#logout" prefHeight="25.0" prefWidth="157.0" text="Logout" />
+        <Region prefWidth="0" />
+    </HBox>
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@style.css" tabClosingPolicy="UNAVAILABLE">
+    <tabs>
+      <Tab text="Group">
+          <content>
+              <fx:include fx:id="groupTabPage" source="group.fxml" />
+          </content>
+      </Tab>
+      <Tab text="Backlog">
+          <content>
+              <fx:include fx:id="backlogTabPage" source="backlog.fxml" />
+          </content>
+      </Tab>
+      <Tab text="Sprint">
+          <content>
+              <fx:include fx:id="sprintTabPage" source="sprint.fxml" />
+          </content>
+      </Tab>
+      <Tab text="Archive">
+          <content>
+              <fx:include fx:id="archiveTabPage" source="archive.fxml" />
+          </content>
+      </Tab>
+  </tabs>
+</TabPane>
+</VBox>

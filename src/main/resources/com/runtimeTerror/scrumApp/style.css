@@ -1,0 +1,40 @@
+.button {
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-border-radius: 10;
+    -fx-background-color: #8BACAA;
+    -fx-background-radius: 10;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.button:hover {
+    -fx-background-color: #6E9A94;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+}
+
+#logoutButton {
+    -fx-background-color: #2E8B57;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+#logoutButton:hover{
+    -fx-background-color: #276B47;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+}
+
+.topLabel {
+    -fx-effect: dropshadow(one-pass-box, black, 2, 2, 0, 0);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+#background {
+    -fx-background-color: B04759;
+}
